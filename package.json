@@ -1,0 +1,19 @@
+{
+  "name": "selenium-automation-project",
+  "version": "1.0.0",
+  "description": "Automated Testing with Selenium WebDriver + JavaScript",
+  "scripts": {
+    "test": "mocha tests/login.test.js tests/form.test.js tests/search.test.js --timeout 30000",
+    "test:login": "mocha tests/login.test.js --timeout 30000",
+    "test:form": "mocha tests/form.test.js --timeout 30000",
+    "test:search": "mocha tests/search.test.js --timeout 30000"
+  },
+  "dependencies": {
+    "selenium-webdriver": "^4.18.1"
+  },
+  "devDependencies": {
+    "chai": "^5.1.1",
+    "chromedriver": "^146.0.6",
+    "mocha": "^10.4.0"
+  }
+}
